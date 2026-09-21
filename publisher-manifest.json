@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0abfe23c51bb6b28bf0bbac2",
+  "owner": "arjmps",
+  "repo": "page-06f331e292a9c35992a9468f",
+  "title": "长颈鹿",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "06f331e292a9c35992a9468f",
+      "a": "长颈鹿",
+      "b": "2027官方最新地址导航",
+      "entity": "长颈鹿",
+      "brand": "长颈鹿",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "49bc32bab4cec23e284ad2519115b76548b08ca7f0b320cf549375050571b992",
+      "content": {
+        "primary_entity": "长颈鹿",
+        "keyword1": "长颈鹿",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，完成订阅导入后即可开始使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备和流量需求挑选套餐，在客户端导入订阅即可开始加速。",
+          "AI_CLOSING_TITLE": "选择合适的套餐开始使用",
+          "AI_DESCRIPTION": "，长颈鹿提供基础版、旗舰版与团队版三档套餐，月付价格分别为 ¥15、¥35 和 ¥85，按年付对应 ¥150/年、¥350/年 与 ¥850/年。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备并优化游戏专线；团队版每月 1000GB 流量、支持 20 台设备，适合多设备协作场景。",
+          "AI_FEATURES_INTRO": "围绕套餐差异、设备数量与订阅周期选择适合自己的方案。",
+          "AI_FEATURES_TITLE": "选择与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15、年付 ¥150，每月 100GB 流量，适合 3 台以内设备日常网页与视频使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版月付 ¥35、年付 ¥350，每月 300GB 流量，支持 5 台设备，含全节点流媒体解锁与专线游戏优化。",
+          "AI_FEATURE_TEXT_3": "团队版月付 ¥85、年付 ¥850，每月 1000GB 流量，支持 20 台设备，提供 VIP 高带宽节点和定制路由。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "均衡主力",
+          "AI_FEATURE_TITLE_3": "多设备团队",
+          "AI_GUIDE_INTRO": "按选服务、查适配、配订阅的顺序完成设置。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_HERO_INTRO": "长颈鹿提供多档海外加速套餐，覆盖从个人到团队的不同设备规模与流量需求，按年付更划算。",
+          "AI_HERO_SUBTITLE": "多档套餐按设备与流量灵活选择",
+          "AI_HIGHLIGHT_1": "三档套餐月付 ¥15 起",
+          "AI_HIGHLIGHT_2": "年付低至 ¥150/年",
+          "AI_HIGHLIGHT_3": "最多支持 20 台设备在线",
+          "AI_PLANS_INTRO": "基础版、旗舰版、团队版按流量与设备数区分，可结合月付或年付价格进行对比。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "根据日常流量和设备数量，在基础版、旗舰版与团队版之间选定月付或年付方案。",
+          "AI_STEP_TEXT_2": "确认当前设备系统与版本是否满足客户端运行要求，查看订阅导入说明。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅信息，刷新节点后即可开始使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "长颈鹿套餐概览",
+          "AI_FAQ_ANSWER_1": "基础版含每月100GB流量，支持3台设备；旗舰版每月300GB、5台设备，带全节点流媒体解锁和IPLC专线；团队版每月1000GB、20台设备，含VIP高带宽节点和企业定制路由。",
+          "AI_FAQ_ANSWER_2": "年付更划算，基础版¥150/年、旗舰版¥350/年、团队版¥850/年。按月付费则分别为¥15、¥35和¥85，可按使用时长灵活选择。",
+          "AI_FAQ_ANSWER_3": "同一时间在线的设备数量由套餐决定，基础版3台、旗舰版5台、团队版20台。超出后需要先下线其他设备再连接。",
+          "AI_FAQ_ANSWER_4": "主流订阅链接可直接导入Clash、Shadowrocket等客户端，长颈鹿不绑定特定软件。具体导入方式以客户端文档为准，遇到问题可提交工单获取帮助。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供7x24优先工单支持，IPLC专线针对游戏和实时会议做优化。如有低延迟需求，也可以先用团队版的高带宽节点做对比测试。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "长颈鹿套餐在流量和设备数量上有什么区别？",
+          "AI_FAQ_QUESTION_2": "按年付和按月付的价格差多少？",
+          "AI_FAQ_QUESTION_3": "同时可以几台设备在线使用？",
+          "AI_FAQ_QUESTION_4": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_5": "有没有针对游戏加速的线路支持？",
+          "AI_FAQ_TITLE": "常见问题解答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "imingxuan.cn",
+    "host": "imingxuan.cn"
+  },
+  "file_hashes": {
+    "index.html": "145770d2a307ac61c73ba13090e507955907a77b049f48d05874f336471d04bd",
+    "sitemap.xml": "b01d2a0286119f2645bff5cb4bc2f213424e0563cf0fce7aabc707d80a55a087",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "24b3a77422a1bd6f3f1a77a4fa917d961db1c1eeb359ea664eb3f175c765e966",
+    "robots.txt": "8666ee3f2899f4724d37aa81236ee015addb9508645f9a1c87b88d925f1fb242",
+    "d357e53df1d96b55d2d941f73f93115c.txt": "c211a991a8ecc2577dab4aa2af420a046f74e9a9cbe9c8bf659eb6e1005fcbf1"
+  },
+  "revision": "0ec3828c70723826aa2af82e128f8299f059c734f87c133d7d49127528e0462c"
+}
